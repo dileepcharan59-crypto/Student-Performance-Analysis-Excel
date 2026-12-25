@@ -60,6 +60,20 @@ Please refer to the original Kaggle dataset page for its license and attribution
 
 Through this project, I gained practical experience in analyzing structured data, building interactive dashboards, and communicating analytical findings using Microsoft Excel.
 
+ ## Key Insights
+
+- Identified the distribution of students across grade categories.
+- Compared academic performance across different student groups.
+- Examined the relationship between attendance and academic performance.
+- Explored tutoring and study-related patterns.
+
+## Recommendations
+
+- Identify students who may need additional academic support.
+- Monitor attendance and its relationship with performance.
+- Evaluate tutoring patterns to understand student support needs.
+- Use dashboard filters to explore different student categories.
+
 8. Project Status
 
 Completed – Level 1 Beginner Excel Project.
