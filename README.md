@@ -5,6 +5,9 @@ Student Performance Analysis – Excel Dashboard
 This is my first beginner-level Data Analytics project using Microsoft Excel.
 
 The objective of this project is to analyze student academic performance using a dataset containing 2,392 student records and present insights through an interactive Excel dashboard.
+## 📊 Dashboard Preview
+
+![Student Performance Dashboard](EXCEL%20PROJECT%20DASHBOARD.png)
 
 2. Tools and Technologies
 
